@@ -2,7 +2,6 @@
 using UniversityDomain.DataAdapters;
 using UniversityDomain.Entities;
 using UniversityDomain.DataAdapters.DataAdaptersFactory;
-using UniversityDomain.Entities;
 using UniversityDomain.Exceptions.ParcoursExceptions;
 
 namespace UniversityDomain.UseCases.ParcoursUseCases.Create;

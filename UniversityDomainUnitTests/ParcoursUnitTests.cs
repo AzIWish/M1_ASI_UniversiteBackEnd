@@ -2,12 +2,8 @@
 using UniversityDomain.DataAdapters;
 using UniversityDomain.DataAdapters.DataAdaptersFactory;
 using UniversityDomain.Entities;
-using UniversityDomain.UseCases.EtudiantUseCases;
-using UniversityDomain.UseCases.ParcoursUseCases;
-using UniversityDomain.UseCases.ParcoursUseCases.EtudiantDansParcours;
-using UniversityDomain.DataAdapters;
-using UniversityDomain.Entities;
 using UniversityDomain.UseCases.ParcoursUseCases.Create;
+using UniversityDomain.UseCases.ParcoursUseCases.EtudiantDansParcours;
 
 namespace UniversityDomainUnitTests;
 

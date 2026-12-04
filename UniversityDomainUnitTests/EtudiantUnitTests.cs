@@ -2,7 +2,6 @@
 using Moq;
 using UniversityDomain.DataAdapters;
 using UniversityDomain.Entities;
-using UniversityDomain.UseCases.EtudiantUseCases;
 using UniversityDomain.UseCases.EtudiantUseCases.Create;
 
 namespace UniversityDomainUnitTests;
