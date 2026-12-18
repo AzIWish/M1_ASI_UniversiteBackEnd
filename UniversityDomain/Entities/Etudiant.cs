@@ -13,6 +13,9 @@ public class Etudiant
     // ManyToOne : l'étudiant est inscrit dans un parcours
     public Parcours? ParcoursSuivi { get; set; } = null;
 
+    // OneToMany : les notes de l'étudiant (au plus une par UE)
+    public List<Note> Notes { get; set; } = new();
+    
     public override string ToString()
     {
         return $"ID {Id} : {NumEtud} - {Nom} {Prenom} inscrit en "+ParcoursSuivi;
