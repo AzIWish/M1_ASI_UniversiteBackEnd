@@ -25,4 +25,8 @@
       <ProjectReference Include="..\UniversityDomain\UniversityDomain.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Compile Include="obj\NoteUnitTests.cs" />
+    </ItemGroup>
+
 </Project>

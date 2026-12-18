@@ -14,7 +14,7 @@ public class Etudiant
     public Parcours? ParcoursSuivi { get; set; } = null;
 
     // OneToMany : les notes de l'étudiant (au plus une par UE)
-    public List<Note> Notes { get; set; } = new();
+    public List<Note> NotesObtenues { get; set; } = new();
     
     public override string ToString()
     {
